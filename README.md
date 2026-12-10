@@ -3,6 +3,14 @@
 Wait in a queue without standing in it. A clinic, salon or office puts up a QR code. Visitors scan it,
 get a number, and watch their place in line update live on their phone. There is no app to install.
 
+| Waiting in line | Your turn |
+|---|---|
+| <img src="docs/waiting.png" width="300" alt="A visitor's phone showing number 4, two people ahead and a wait of about 30 minutes"> | <img src="docs/your-turn.png" width="300" alt="The same phone turned green, saying it is the visitor's turn"> |
+
+**The staff desk**
+
+<img src="docs/staff-desk.png" width="700" alt="The staff desk showing who is being served, the waiting list and the QR code to join">
+
 ## What it does
 
 - **Visitors** join by QR code or a 6-character code, see their position and estimated wait, and get a sound
