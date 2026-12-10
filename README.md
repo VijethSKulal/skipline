@@ -51,13 +51,17 @@ fetches only what it is allowed to see. A phone that loses connection catches up
 
 ## Deploy
 
-Any host that runs Node.js and supports WebSockets will work, with a hosted PostgreSQL database.
+`render.yaml` sets up the app on Render's free plan, with a free PostgreSQL database from Neon.
 
-- Build command: `npm ci --include=dev && npm run build`
-- Start command: `npm start`
-- Environment variables: `DATABASE_URL`, `JWT_SECRET` (a long random string), `NODE_ENV=production`
+1. Create a Neon project and copy its connection string.
+2. In Render, choose New, then Blueprint, and pick this repository.
+3. Paste the connection string when it asks for `DATABASE_URL`.
 
-The tables are created on first start.
+The tables are created on first start. Free Render services sleep after 15 minutes without visitors, and the
+next visit takes about a minute to load.
+
+Any other Node.js host that supports WebSockets also works. Use the same commands and variables as
+`render.yaml`.
 
 ## Known limits
 

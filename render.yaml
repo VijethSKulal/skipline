@@ -1,0 +1,17 @@
+# Render reads this file to create the web service. DATABASE_URL is asked for during setup.
+services:
+  - type: web
+    name: skipline
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
