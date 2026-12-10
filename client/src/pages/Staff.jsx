@@ -48,7 +48,7 @@ export default function Staff() {
 
       <div className="desk-grid">
         <div>
-          <section className="now" aria-live="polite">
+          <section className="serving-panel" aria-live="polite">
             <p>Now serving</p>
             {serving
               ? <><p className="now-number">{serving.number}</p><p className="now-name">{serving.name}</p></>
